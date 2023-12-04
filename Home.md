@@ -1,5 +1,5 @@
 # vNNro veebileht
-Tere tulemast vNNro-rühma veebilehe vikisse!
+Tere tulemast vNNro-rühma [veebilehe](https://kodu.ut.ee/~annasulg/index.html) vikisse!
 
 ## Repositooriumi kaustastruktuur
 Põhilised lehed lähevad juurkausta. `src`-kaustas asuvad .js-failid, `css`-kaustas .css failid ja `md`-kaustas .md failid.
